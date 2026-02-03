@@ -1,0 +1,243 @@
+[2026-01-02 22:27:59] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 22:27:59] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 22:27:59] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 22:27:59] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 22:27:59] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 22:28:17] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ahmet Yonetici
+[2026-01-02 22:29:08] Personel: SISTEM     | İşlem: Yönetici SY-01 tarafından personel silindi: MT-02
+[2026-01-02 22:32:22] Personel: SISTEM     | İşlem: ANA KASA: -400000.0 TL çıkış yapıldı.
+[2026-01-02 22:32:22] Personel: SISTEM     | İşlem: Atılım Bankası Ankara Ana Şubesi için merkezden nakit ikmali yapıldı.
+[2026-01-02 22:33:28] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-02 22:42:38] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 22:42:38] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 22:42:38] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 22:42:38] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 22:42:38] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 22:45:10] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 22:45:10] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 22:45:10] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 22:45:10] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 22:45:10] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 22:45:27] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-02 22:54:35] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 22:54:35] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 22:54:35] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 22:54:35] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 22:54:35] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 22:56:11] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 22:56:11] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 22:56:11] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 22:56:11] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 22:56:11] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 22:57:09] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 22:57:09] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 22:57:09] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 22:57:09] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 22:57:09] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 22:57:35] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: sy-91
+[2026-01-02 22:57:43] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ahmet Yonetici
+[2026-01-02 22:57:55] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-02 22:58:06] Personel: SISTEM     | İşlem: ATILM hissesi güncellendi: 185.75 TL
+[2026-01-02 23:02:52] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 23:02:52] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 23:02:52] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 23:02:52] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 23:02:52] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 23:03:50] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-02 23:03:50] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-02 23:03:50] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-02 23:03:50] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-02 23:03:50] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-02 23:04:04] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: 902
+[2026-01-02 23:04:40] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 01:11:38] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-03 01:11:38] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-03 01:11:38] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:11:38] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:11:38] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:11:42] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-03 01:11:42] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-03 01:11:42] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:11:42] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:11:42] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:12:07] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 01:15:31] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-03 01:15:31] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-03 01:15:31] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:15:31] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:15:31] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:19:54] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-03 01:19:54] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-03 01:19:54] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:19:54] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:19:54] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:20:23] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt dosyası varsayılan verilerle oluşturuldu.
+[2026-01-03 01:20:23] Personel: SISTEM     | İşlem: Sistem: musteriler.txt dosyası oluşturuldu.
+[2026-01-03 01:20:23] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:20:23] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:20:23] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:22:52] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt ilk kez oluşturuldu.
+[2026-01-03 01:22:52] Personel: SISTEM     | İşlem: Sistem: musteriler.txt ilk kez oluşturuldu.
+[2026-01-03 01:22:52] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:22:52] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:22:52] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:25:26] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:25:26] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:25:26] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:25:26] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:25:26] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:27:18] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:27:18] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:27:18] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:27:18] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:27:18] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:33:19] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:33:19] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:33:19] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:33:19] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:33:19] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 01:37:25] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:37:25] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 01:37:25] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 01:37:25] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 01:37:25] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 11:59:01] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 11:59:01] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 11:59:01] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 11:59:01] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 11:59:01] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:01:53] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 12:01:53] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 12:01:53] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 12:01:54] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:01:54] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:07:43] Personel: SISTEM     | İşlem: Sistem: calisanlar.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 12:07:43] Personel: SISTEM     | İşlem: Sistem: musteriler.txt varsayılan verilerle oluşturuldu.
+[2026-01-03 12:07:43] Personel: SISTEM     | İşlem: Banka Log Sistemi Başlatıldı.
+[2026-01-03 12:07:43] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:07:43] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:19:18] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:19:18] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:20:28] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:20:28] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:22:30] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:22:30] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:23:09] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: 902
+[2026-01-03 12:23:43] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 12:30:57] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:30:57] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:35:16] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ahmet Yonetici
+[2026-01-03 12:42:33] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 12:48:44] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:48:44] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:49:00] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:49:00] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:49:18] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 12:51:02] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:51:02] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:51:15] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 12:52:54] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 12:52:54] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 12:53:16] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 13:13:38] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 13:13:38] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 13:13:56] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 13:15:21] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 13:15:21] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 13:15:31] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 13:18:58] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 13:18:58] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 13:19:03] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 13:36:23] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 13:36:23] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 13:36:24] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 13:36:24] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 13:36:47] Personel: SISTEM     | İşlem: Giriş Yapıldı: Selin Operasyon
+[2026-01-03 13:37:47] Personel: SISTEM     | İşlem: Giriş Yapıldı: Hakan Temsilci
+[2026-01-03 13:38:18] Personel: SISTEM     | İşlem: Giriş Yapıldı: Kemal Mufettis
+[2026-01-03 13:38:51] Personel: SISTEM     | İşlem: Giriş Yapıldı: Lale Gise
+[2026-01-03 14:20:28] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 14:20:28] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 14:24:41] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 14:25:14] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 14:26:01] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 14:26:01] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 14:26:06] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 16:32:52] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 16:32:52] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 16:33:04] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ahmet Yonetici
+[2026-01-03 16:45:53] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 16:45:53] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 16:46:06] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ahmet Yonetici
+[2026-01-03 16:46:31] Personel: SISTEM     | İşlem: Giriş Yapıldı: Hakan Temsilci
+[2026-01-03 16:48:57] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 16:48:57] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 16:49:19] Personel: SISTEM     | İşlem: Giriş Yapıldı: Hakan Temsilci
+[2026-01-03 16:51:00] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 16:51:00] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 16:51:20] Personel: SISTEM     | İşlem: Giriş Yapıldı: Hakan Temsilci
+[2026-01-03 16:52:09] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 16:52:09] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 16:52:23] Personel: SISTEM     | İşlem: Giriş Yapıldı: Hakan Temsilci
+[2026-01-03 16:52:40] Personel: MT-01      | İşlem: Yeni Müşteri Portföye Eklendi: 101010101
+[2026-01-03 16:52:40] Personel: MT-01      | İşlem: Kart Segment Analizi Yapıldı: 101010101 -> Standart
+[2026-01-03 16:53:32] Personel: MT-01      | İşlem: Yeni Müşteri Portföye Eklendi: 1010100101
+[2026-01-03 16:53:32] Personel: MT-01      | İşlem: Kart Segment Analizi Yapıldı: 1010100101 -> Platinum
+[2026-01-03 16:56:15] Personel: SISTEM     | İşlem: Giriş Yapıldı: Kemal Mufettis
+[2026-01-03 16:57:35] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: 
+[2026-01-03 18:47:02] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 18:47:02] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 18:47:03] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 18:47:03] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 18:47:05] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 18:47:05] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 18:47:31] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: 11122233344
+[2026-01-03 18:47:41] Personel: SISTEM     | İşlem: Giriş Yapıldı: Hakan Temsilci
+[2026-01-03 19:01:20] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 19:01:20] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 19:01:38] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mert Danisman
+[2026-01-03 19:02:04] Personel: SISTEM     | İşlem: THYAO hissesi güncellendi: 310.45 TL
+[2026-01-03 19:13:34] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 19:13:34] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 19:14:01] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 19:14:01] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 19:14:16] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 19:17:26] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 19:17:26] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 19:17:48] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: 34343434343
+[2026-01-03 19:17:59] Personel: SISTEM     | İşlem: Giriş Yapıldı: Omer Mudur
+[2026-01-03 21:18:00] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:18:00] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:18:27] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ahmet Yonetici
+[2026-01-03 21:19:55] Personel: SISTEM     | İşlem: Yönetici SY-01 tarafından personel silindi: YD-01
+[2026-01-03 21:21:47] Personel: SISTEM     | İşlem: ANA KASA: -400000.0 TL çıkış yapıldı.
+[2026-01-03 21:21:47] Personel: SISTEM     | İşlem: Atılım Bankası Ankara Ana Şubesi için merkezden nakit ikmali yapıldı.
+[2026-01-03 21:23:02] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:27:56] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:27:56] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:28:13] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:30:12] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:30:12] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:30:25] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:32:35] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:32:35] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:32:38] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:32:38] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:32:46] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:34:13] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:34:13] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:34:16] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:34:16] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:34:28] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: ku-01
+[2026-01-03 21:34:33] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:40:58] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:40:58] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:41:10] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:43:04] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:43:04] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:43:19] Personel: SISTEM     | İşlem: Tüm sistem verileri başarıyla belleğe yüklendi.
+[2026-01-03 21:43:19] Personel: SISTEM     | İşlem: Sistem Başlatıldı. Veriler yüklendi.
+[2026-01-03 21:43:35] Personel: SISTEM     | İşlem: Giriş Yapıldı: Ayse Kredi
+[2026-01-03 21:45:41] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 21:46:17] Personel: SISTEM     | İşlem: Giriş Yapıldı: Mehmet Kart
+[2026-01-03 21:50:34] Personel: SISTEM     | İşlem: Hatalı giriş denemesi: 66600011122

@@ -1,0 +1,10 @@
+06-001|Ankara Merkez Subesi
+34-001|Istanbul Levent Subesi
+35-001|Izmir Karsiyaka Subesi
+01-001|Adana Seyhan Subesi
+16-001|Bursa Nilufer Subesi
+07-001|Antalya Muratpasa Subesi
+42-001|Konya Selcuklu Subesi
+61-001|Trabzon Ortahisar Subesi
+25-001|Erzurum Yakutiye Subesi
+21-001|Diyarbakir Sur Subesi
